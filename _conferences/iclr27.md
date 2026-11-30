@@ -10,7 +10,7 @@ num: 70
 tags: ["ML"]
 timezone: "UTC−12"
 id: "iclr27"
-verified_on: "2026-10-25"
+verified_on: "2026-11-30"
 sources:
   - "https://iclr.cc/Conferences/2027"
   - "https://iclr.cc/Conferences/2027/Dates"
@@ -58,6 +58,6 @@ tracks:
         decision: false
       - label: "Decision"
         date: null
-        display: "Nov 29, 2026"
+        display: "Dec 7, 2026"
         decision: true
 ---
