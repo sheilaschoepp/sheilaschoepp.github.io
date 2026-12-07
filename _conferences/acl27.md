@@ -10,7 +10,7 @@ num: 220
 tags: ["NLP"]
 timezone: "UTC−12"
 id: "acl27"
-verified_on: "2026-10-25"
+verified_on: "2026-12-07"
 sources:
   - "https://2026.aclweb.org/calls/industry_track/"
   - "https://2026.aclweb.org/calls/main_conference_papers/"
@@ -29,10 +29,9 @@ tracks:
         decision: false
       - label: "Decision"
         date: null
-        display: "Apr 4, 2027"
+        display: "May 7, 2027"
+        source: "https://2027.aclweb.org/"
         decision: true
-        tentative_from: 2026
-        source: "https://2026.aclweb.org/calls/main_conference_papers/"
   - name: "Theme track: Homogenization and knowledge collapse in LLMs"
     source: "https://2027.aclweb.org/calls/main/"
     deadlines:
@@ -42,9 +41,8 @@ tracks:
         decision: false
       - label: "Decision"
         date: null
-        display: "Apr 4, 2027"
-        tentative_from: 2026
-        source: "https://2026.aclweb.org/calls/main_conference_papers/"
+        display: "May 7, 2027"
+        source: "https://2027.aclweb.org/"
         decision: true
   - name: "Industry Track"
     source: "https://2027.aclweb.org/calls/industry_track/"

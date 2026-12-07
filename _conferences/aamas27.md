@@ -23,7 +23,9 @@ sources:
   - "https://ala-workshop.github.io/"
   - "https://coin-workshop.github.io/coine-2026-paphos/"
   - "https://coin-workshop.github.io/coine_workshop_series.html"
-verified_on: "2026-10-25"
+  - "https://ala2027.github.io/"
+  - "https://coin-workshop.github.io/coine-2027-hanoi/call_for_papers.html"
+verified_on: "2026-12-07"
 tracks:
   - name: "Main track"
     source: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/"
@@ -69,30 +71,26 @@ tracks:
         display: "Jan 21, 2027"
         decision: true
   - name: "ALA: Adaptive and Learning Agents (workshop)"
-    source: "https://alaworkshop2026.github.io/"
+    source: "https://ala2027.github.io/"
     deadlines:
       - label: "Paper"
+        date: "2027-01-24T23:59:00-12:00"
+        display: "Jan 24, 2027"
+        decision: false
+      - label: "Decision"
         date: null
         display: "Feb 26, 2027"
-        tentative_from: 2026
-        decision: false
-      - label: "Decision"
-        date: null
-        display: "Mar 26, 2027"
-        tentative_from: 2026
         decision: true
   - name: "COINE: Coordination, Organizations, Institutions, Norms and Ethics (workshop)"
-    source: "https://coin-workshop.github.io/coine-2026-paphos/"
+    source: "https://coin-workshop.github.io/coine-2027-hanoi/call_for_papers.html"
     deadlines:
       - label: "Paper"
         date: null
-        display: "Feb 23, 2027"
-        tentative_from: 2026
+        display: "Jan 24, 2027"
         decision: false
       - label: "Decision"
         date: null
-        display: "Mar 20, 2027"
-        tentative_from: 2026
+        display: "Feb 28, 2027"
         decision: true
   - name: "Workshop proposals"
     source: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-workshops/"

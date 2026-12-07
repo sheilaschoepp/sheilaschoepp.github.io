@@ -10,7 +10,7 @@ num: 150
 tags: ["RL", "ML"]
 timezone: "UTC−12"
 id: "rldm27"
-verified_on: "2026-10-25"
+verified_on: "2026-12-07"
 sources:
   - "https://rldm.org/"
   - "https://rldm.org/call-for-abstracts-2027/"
@@ -22,7 +22,7 @@ tracks:
       - label: "Extended abstract"
         submission_type: paper
         date: null
-        display: "Jan 20, 2027"
+        display: "Jan 27, 2027"
         decision: false
       - label: "Decision"
         date: null
