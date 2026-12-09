@@ -24,7 +24,7 @@ nav_order: 3
 <div class="conference-deadlines" id="conference-browser">
   <p class="conf-notice" role="note">
     <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
-    <span><strong>Check dates before you rely on them.</strong> This page is maintained by Claude, an AI assistant, and may contain errors. Confirm each deadline on the conference's official site.</span>
+    <span><strong>Maintained by Claude, an AI assistant.</strong> Dates may contain errors, so check each conference's official site.</span>
   </p>
   <div class="conf-toolbar">
     {% include site_filter.liquid id='conf-search' label='Search conferences, workshops, tracks, or locations' %}
