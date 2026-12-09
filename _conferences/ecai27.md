@@ -14,18 +14,39 @@ sources:
   - "https://2026.ijcai.org/important-dates/"
   - "https://ecai2027.org/"
   - "https://ecai2027.org/calls/main-track.html"
+  - "https://ecai2027.org/calls/pais-track.html"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-workshop-proposals/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-tutorials/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-dc-paprs/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-demos/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-competitions-and-challenges/"
-verified_on: "2026-12-07"
+verified_on: "2026-12-09"
 tracks:
   - name: "Main track"
     source: "https://ecai2027.org/calls/main-track.html"
     deadlines:
+      - label: "Abstract"
+        submission_type: abstract
+        date: "2027-04-26T23:59:00-12:00"
+        display: "Apr 26, 2027"
+        decision: false
       - label: "Paper"
         submission_type: paper
+        date: "2027-04-30T23:59:00-12:00"
+        display: "Apr 30, 2027"
+        decision: false
+      - label: "Decision"
+        date: null
+        display: "Jul 16, 2027"
+        decision: true
+  - name: "PAIS: Prestigious Applications of Intelligent Systems"
+    source: "https://ecai2027.org/calls/pais-track.html"
+    deadlines:
+      - label: "Abstract"
+        date: "2027-04-26T23:59:00-12:00"
+        display: "Apr 26, 2027"
+        decision: false
+      - label: "Paper"
         date: "2027-04-30T23:59:00-12:00"
         display: "Apr 30, 2027"
         decision: false

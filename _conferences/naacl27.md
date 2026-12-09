@@ -10,8 +10,9 @@ num: 210
 tags: ["NLP"]
 timezone: "UTC−12"
 id: "naacl27"
-verified_on: "2026-12-07"
+verified_on: "2026-12-09"
 sources:
+  - "https://2027.naacl.org/calls/srw/"
   - "https://2027.naacl.org/"
   - "https://2027.naacl.org/calls/main_conference_papers/"
   - "https://2027.naacl.org/calls/workshops/"
@@ -51,6 +52,17 @@ tracks:
       - label: "Decision"
         date: "2027-02-10T23:59:00-12:00"
         display: "Feb 10, 2027"
+        decision: true
+  - name: "Student Research Workshop"
+    source: "https://2027.naacl.org/calls/srw/"
+    deadlines:
+      - label: "Paper"
+        date: "2027-01-11T23:59:00-12:00"
+        display: "Jan 11, 2027"
+        decision: false
+      - label: "Decision"
+        date: null
+        display: "Mar 8, 2027"
         decision: true
   - name: "Workshop proposals"
     source: "https://2027.naacl.org/calls/workshops/"
