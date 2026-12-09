@@ -2,7 +2,7 @@
 layout: page
 title: conferences
 permalink: /conferences/
-description: Status and sorting follow the main-track paper deadline, or the abstract deadline when no paper date is available.
+description: Status and sorting follow the main-track paper deadline, or the abstract deadline when no paper date is available. This page is maintained by Claude, an AI assistant, and may contain errors. Check dates against each conference's official site before relying on them.
 nav: false
 nav_order: 3
 ---
