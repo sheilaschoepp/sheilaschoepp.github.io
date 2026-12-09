@@ -2,7 +2,7 @@
 layout: page
 title: conferences
 permalink: /conferences/
-description: Status and sorting follow the main-track paper deadline, or the abstract deadline when no paper date is available. This page is maintained by Claude, an AI assistant, and may contain errors. Check dates against each conference's official site before relying on them.
+description: Status and sorting follow the main-track paper deadline, or the abstract deadline when no paper date is available.
 nav: false
 nav_order: 3
 ---
@@ -22,6 +22,10 @@ nav_order: 3
 {% assign filter_tags = filter_tags | uniq | sort %}
 
 <div class="conference-deadlines" id="conference-browser">
+  <p class="conf-notice" role="note">
+    <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+    <span><strong>Check dates before you rely on them.</strong> This page is maintained by Claude, an AI assistant, and may contain errors. Confirm each deadline on the conference's official site.</span>
+  </p>
   <div class="conf-toolbar">
     {% include site_filter.liquid id='conf-search' label='Search conferences, workshops, tracks, or locations' %}
     <div class="conf-tag-filters" role="group" aria-label="Filter by research area">

@@ -495,3 +495,23 @@ html[data-theme="dark"] .conference-deadlines {
     grid-column: 2;
   }
 }
+
+.conference-deadlines .conf-notice {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin: 0 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--conf-urgent-color);
+  border-left-width: 5px;
+  border-radius: 0.5rem;
+  background: var(--conf-urgent-background);
+  color: var(--conf-urgent-color);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.conference-deadlines .conf-notice i {
+  margin-top: 0.2rem;
+  flex: none;
+}
