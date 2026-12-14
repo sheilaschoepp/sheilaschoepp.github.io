@@ -2,15 +2,15 @@
 shortname: "RLC 2027"
 name: "Reinforcement Learning Conference"
 location: "Brown University, Providence, RI, USA; Nyborg, Denmark (joint with EWRL)"
-dates: "August 2–6, 2027 (Providence); August 22–25, 2027 (Nyborg)"
-start_date: "2027-08-02"
+dates: "Late July / Early August 2027 (Providence); August 22–25, 2027 (Nyborg)"
+start_date: ""
 end_date: "2027-08-25"
 website: "https://rl-conference.cc/"
 num: 160
 tags: ["RL", "ML"]
 timezone: "N/A"
 id: "rlc27"
-verified_on: "2026-11-16"
+verified_on: "2026-12-14"
 sources:
   - "https://rl-conference.cc/2027/index.html"
   - "https://rl-conference.cc/2026/index.html"

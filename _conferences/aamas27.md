@@ -25,7 +25,7 @@ sources:
   - "https://coin-workshop.github.io/coine_workshop_series.html"
   - "https://ala2027.github.io/"
   - "https://coin-workshop.github.io/coine-2027-hanoi/call_for_papers.html"
-verified_on: "2026-12-07"
+verified_on: "2026-12-14"
 tracks:
   - name: "Main track"
     source: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/"
@@ -84,13 +84,17 @@ tracks:
   - name: "COINE: Coordination, Organizations, Institutions, Norms and Ethics (workshop)"
     source: "https://coin-workshop.github.io/coine-2027-hanoi/call_for_papers.html"
     deadlines:
+      - label: "Abstract"
+        date: null
+        display: "Jan 21, 2027"
+        decision: false
       - label: "Paper"
         date: null
-        display: "Jan 24, 2027"
+        display: "Jan 28, 2027"
         decision: false
       - label: "Decision"
         date: null
-        display: "Feb 28, 2027"
+        display: "Mar 1, 2027"
         decision: true
   - name: "Workshop proposals"
     source: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-workshops/"

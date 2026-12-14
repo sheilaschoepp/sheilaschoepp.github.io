@@ -10,7 +10,7 @@ num: 50
 tags: ["RO", "HCI"]
 timezone: "UTC−12"
 id: "hri27"
-verified_on: "2026-10-25"
+verified_on: "2026-12-14"
 sources:
   - "https://humanrobotinteraction.org/2027/"
   - "https://humanrobotinteraction.org/2027/full-papers/"
@@ -76,13 +76,11 @@ tracks:
     deadlines:
       - label: "Paper"
         date: null
-        display: "Feb 16, 2027"
-        tentative_from: 2026
+        display: "Feb 12, 2027"
         decision: false
       - label: "Decision"
         date: null
-        display: "Mar 2, 2027"
-        tentative_from: 2026
+        display: "Feb 24, 2027"
         decision: true
   - name: "Workshop proposals"
     source: "https://humanrobotinteraction.org/2027/workshops-tutorials/"

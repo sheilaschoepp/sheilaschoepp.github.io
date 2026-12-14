@@ -14,6 +14,7 @@ sources:
   - "https://icaps27.icaps-conference.org/calls/cfp/"
   - "https://icaps27.icaps-conference.org/calls/special_tracks/"
   - "https://icaps27.icaps-conference.org/dates/"
+  - "https://icaps27.icaps-conference.org/news/"
   - "https://icaps26.icaps-conference.org/calls/workshops/"
   - "https://icaps26.icaps-conference.org/program/workshops/haxp/"
   - "https://icaps25.icaps-conference.org/program/workshops/haxp/"
@@ -21,7 +22,7 @@ sources:
   - "https://groups.google.com/g/planning-list/c/Wm9ri4eo940"
   - "https://icaps26.icaps-conference.org/program/workshops/planrob/"
   - "https://icaps25.icaps-conference.org/program/workshops/planrob/"
-verified_on: "2026-10-25"
+verified_on: "2026-12-14"
 tracks:
   - name: "Main track"
     source: "https://icaps27.icaps-conference.org/calls/cfp/"
@@ -38,7 +39,7 @@ tracks:
         decision: false
       - label: "Decision"
         date: null
-        display: "Feb 26, 2027"
+        display: "Mar 19, 2027"
         decision: true
   - name: "Planning Under a Different Name"
     source: "https://icaps27.icaps-conference.org/calls/special_tracks/"
@@ -53,7 +54,7 @@ tracks:
         decision: false
       - label: "Decision"
         date: null
-        display: "Feb 26, 2027"
+        display: "Mar 19, 2027"
         decision: true
   - name: "HAXP: Human-Aware and Explainable Planning (workshop)"
     source: "https://haxp-icaps.web.app/"
