@@ -2,15 +2,15 @@
 shortname: "CoLLAs 2027"
 name: "Conference on Lifelong Learning Agents"
 location: "Hélène-Desmarais Building, HEC Montréal, Montreal, Canada"
-dates: "Sep 13–16, 2027"
-start_date: "2027-09-13"
-end_date: "2027-09-16"
+dates: "Sep 14–17, 2027"
+start_date: "2027-09-14"
+end_date: "2027-09-17"
 website: "https://lifelong-ml.cc/"
 num: 170
 tags: ["ML"]
 timezone: "UTC−12"
 id: "collas27"
-verified_on: "2026-12-09"
+verified_on: "2026-12-21"
 sources:
   - "https://lifelong-ml.cc/"
   - "https://lifelong-ml.cc/Conferences/2026/call"

@@ -15,12 +15,13 @@ sources:
   - "https://ecai2027.org/"
   - "https://ecai2027.org/calls/main-track.html"
   - "https://ecai2027.org/calls/pais-track.html"
+  - "https://ecai2027.org/calls/workshops.html"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-workshop-proposals/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-tutorials/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-dc-paprs/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-demos/"
   - "https://2026.ijcai.org/ijcai-ecai-2026-call-for-competitions-and-challenges/"
-verified_on: "2026-12-09"
+verified_on: "2026-12-21"
 tracks:
   - name: "Main track"
     source: "https://ecai2027.org/calls/main-track.html"
@@ -55,7 +56,7 @@ tracks:
         display: "Jul 16, 2027"
         decision: true
   - name: "Workshop proposals"
-    source: "https://ecai2027.org/#deadlines-section"
+    source: "https://ecai2027.org/calls/workshops.html"
     deadlines:
       - label: "Proposal"
         date: null
